@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI | Enterprise AI Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Shader Background (Fixed behind content) -->
+    <div id="shader-background"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">Nexus<span>AI</span></div>
+            <nav class="nav">
+                <a href="#services">Services</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+            <a href="#contact" class="btn btn-nav">Get Started</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <div class="badge">Next-Gen Intelligence</div>
+                    <h1>Transform Your Business with <span class="text-gradient">AI</span></h1>
+                    <p>We build intelligent systems, from responsive AI websites to autonomous agents and advanced chatbots, designed to scale your operations.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary">Explore Services</a>
+                        <a href="#contact" class="btn btn-secondary">Book a Call</a>
+                    </div>
+                </div>
+                <!-- Spline 3D container -->
+                <div class="hero-visual fade-in-up delay-1">
+                    <div id="spline-container">
+                        <div id="loader">
+                            <div class="spinner"></div>
+                        </div>
+                        <canvas id="canvas3d"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2>Our Services</h2>
+                    <p>Comprehensive AI solutions tailored for modern enterprises.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card fade-in-up">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <h3>AI Websites</h3>
+                        <p>Dynamic, intelligent websites that adapt to user behavior and optimize for conversions in real-time.</p>
+                    </div>
+                    <div class="service-card fade-in-up delay-1">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                        </div>
+                        <h3>Autonomous Agents</h3>
+                        <p>Custom AI agents built to automate complex workflows and handle repetitive business operations seamlessly.</p>
+                    </div>
+                    <div class="service-card fade-in-up delay-2">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        </div>
+                        <h3>Smart Chatbots</h3>
+                        <p>Conversational AI that understands context, resolves customer queries instantly, and learns over time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <div class="feature-row">
+                    <div class="feature-text fade-in-up">
+                        <h2>Engineered for Scale</h2>
+                        <p>Our solutions are built on cutting-edge AI models, ensuring high performance, low latency, and robust security. We abstract the complexity so you can focus on growth.</p>
+                        <ul class="feature-list">
+                            <li><span>✓</span> Seamless Integration</li>
+                            <li><span>✓</span> Advanced Data Security</li>
+                            <li><span>✓</span> 24/7 Operational Uptime</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual fade-in-up delay-1">
+                        <div class="glass-panel" style="height: 450px; position: relative; overflow: hidden; padding: 0;">
+                            <div id="loader-features">
+                                <div class="spinner"></div>
+                            </div>
+                            <canvas id="canvas3d-features"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="cta-section">
+            <div class="container cta-container fade-in-up">
+                <h2>Ready to build the future?</h2>
+                <p>Let's discuss how AI can transform your workflow.</p>
+                <a href="mailto:hello@nexusai.com" class="btn btn-primary btn-large">Start a Project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">Nexus<span>AI</span></div>
+                <p>Empowering businesses with intelligent solutions.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="link-group">
+                    <h4>Social</h4>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Nexus AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="module">
+        import { Application } from 'https://esm.sh/@splinetool/runtime';
+
+        // Hero Spline Scene
+        const canvas = document.getElementById('canvas3d');
+        const loader = document.getElementById('loader');
+        const spline = new Application(canvas);
+        const SCENE_URL = 'https://prod.spline.design/9AEDiP-OD3GLPJ4z/scene.splinecode';
+
+        spline.load(SCENE_URL).then(() => {
+            console.log('✅ Hero Spline Scene loaded');
+            loader.classList.add('hidden');
+            canvas.classList.add('loaded');
+        });
+
+        // Features Spline Scene
+        const canvasFeatures = document.getElementById('canvas3d-features');
+        const loaderFeatures = document.getElementById('loader-features');
+        const splineFeatures = new Application(canvasFeatures);
+        const FEATURES_SCENE_URL = 'https://prod.spline.design/ctruR-a8cMiXKwK1/scene.splinecode';
+
+        splineFeatures.load(FEATURES_SCENE_URL).then(() => {
+            console.log('✅ Features Spline Scene loaded');
+            loaderFeatures.classList.add('hidden');
+            canvasFeatures.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>
